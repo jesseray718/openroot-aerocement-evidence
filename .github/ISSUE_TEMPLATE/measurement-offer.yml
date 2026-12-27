@@ -1,0 +1,21 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+name: Measurement offer / new physical data
+description: You can measure something the models currently assume ([A] or unsourced [L])
+labels: [measurement, evidence]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project contains **zero measured values**. The cheapest experiments that would
+        change conclusions are listed in `docs/PREPUBLICATION_CHECKLIST.md` item 7 and in
+        Section B (experiments E1–E6) and Section C (measurements T1–T4) of
+        `docs/sections/B_mix.md` / `C_buried_tunnel.md`.
+  - type: textarea
+    id: what
+    attributes: {label: "What did you measure / propose to measure?", validations: {required: true}}
+  - type: input
+    id: which
+    attributes: {label: "Assumption ID it settles (e.g. F-D1 permeability, E1 film thickness)", }
+  - type: textarea
+    id: method
+    attributes: {label: "Method + uncertainty budget", validations: {required: true}}

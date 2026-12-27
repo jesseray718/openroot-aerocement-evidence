@@ -1,0 +1,60 @@
+<!--
+SPDX-FileCopyrightText: 2026 Jesse Ray McMillen (GitHub: jesseray718)
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" font-family="sans-serif" font-size="11">
+<rect width="960" height="480" fill="white"/>
+<text x="480.0" y="22" text-anchor="middle" font-size="14">Section E: energy ledger per kg dry air — SE-Mo corridor, selected passive spiral design (SIM8)</text>
+<rect x="120" y="251.7" width="90" height="98.3" fill="#37c" opacity="0.85"/>
+<text x="215" y="304.9" fill="#333">sensible: 21.1 kJ/kg</text>
+<rect x="120" y="246.7" width="90" height="5.0" fill="#9bd" opacity="0.85"/>
+<text x="215" y="253.2" fill="#333">cross term: 1.070 kJ/kg</text>
+<rect x="120" y="108.7" width="90" height="138.0" fill="#2a5" opacity="0.85"/>
+<text x="215" y="181.7" fill="#333">latent (moisture removed): 29.6 kJ/kg</text>
+<text x="165" y="368" text-anchor="middle">Service delivered (dh)</text>
+<rect x="310" y="214.7" width="90" height="135.3" fill="#c80" opacity="0.85"/>
+<text x="405" y="286.3" fill="#333">regen heat floor [L]: 29.0 kJ/kg</text>
+<rect x="310" y="214.7" width="90" height="0.0" fill="#c44" opacity="0.85"/>
+<text x="405" y="218.7" fill="#333">fan (passive design): 0.001 kJ/kg</text>
+<text x="355" y="368" text-anchor="middle">Inputs (defined)</text>
+<line x1="90" y1="350.0" x2="520" y2="350.0" stroke="#eee"/>
+<text x="82" y="354.0" text-anchor="end">0</text>
+<line x1="90" y1="303.3333333333333" x2="520" y2="303.3333333333333" stroke="#eee"/>
+<text x="82" y="307.3333333333333" text-anchor="end">10</text>
+<line x1="90" y1="256.6666666666667" x2="520" y2="256.6666666666667" stroke="#eee"/>
+<text x="82" y="260.6666666666667" text-anchor="end">20</text>
+<line x1="90" y1="210.0" x2="520" y2="210.0" stroke="#eee"/>
+<text x="82" y="214.0" text-anchor="end">30</text>
+<line x1="90" y1="163.33333333333334" x2="520" y2="163.33333333333334" stroke="#eee"/>
+<text x="82" y="167.33333333333334" text-anchor="end">40</text>
+<line x1="90" y1="116.66666666666666" x2="520" y2="116.66666666666666" stroke="#eee"/>
+<text x="82" y="120.66666666666666" text-anchor="end">50</text>
+<line x1="90" y1="70.0" x2="520" y2="70.0" stroke="#eee"/>
+<text x="82" y="74.0" text-anchor="end">60</text>
+<text x="50" y="210" transform="rotate(-90 50 210)" text-anchor="middle">kJ per kg dry air</text>
+<text x="90" y="54" fill="#555">A) flows — service identity closes exactly (C3); regen floor is a LOWER bound (additives unquantified)</text>
+<text x="720" y="54" text-anchor="middle" fill="#555">B) R_th = dh / q_regen_floor — defined ratio, upper bound; NOT a COP, NOT an efficiency</text>
+<line x1="590" y1="330.0" x2="900" y2="330.0" stroke="#eee"/>
+<text x="584" y="334.0" text-anchor="end">0.00</text>
+<line x1="590" y1="270.0" x2="900" y2="270.0" stroke="#eee"/>
+<text x="584" y="274.0" text-anchor="end">0.85</text>
+<line x1="590" y1="210.0" x2="900" y2="210.0" stroke="#eee"/>
+<text x="584" y="214.0" text-anchor="end">1.71</text>
+<line x1="590" y1="150.0" x2="900" y2="150.0" stroke="#eee"/>
+<text x="584" y="154.0" text-anchor="end">2.56</text>
+<line x1="590" y1="90.0" x2="900" y2="90.0" stroke="#eee"/>
+<text x="584" y="94.0" text-anchor="end">3.41</text>
+<circle cx="600.0" cy="204.4" r="5" fill="#2a5" stroke="#2a5" stroke-width="2"/>
+<text x="600.0" y="194.4" text-anchor="middle">1.78</text>
+<text x="600.0" y="350" text-anchor="middle">r_dry=5%</text>
+<text x="600.0" y="364" text-anchor="middle" fill="#c44"></text>
+<circle cx="710.0" cy="185.2" r="5" fill="white" stroke="#2a5" stroke-width="2"/>
+<text x="710.0" y="175.2" text-anchor="middle">2.06</text>
+<text x="710.0" y="350" text-anchor="middle">r_dry=10%</text>
+<text x="710.0" y="364" text-anchor="middle" fill="#c44">CONDENSE: not deliverable</text>
+<circle cx="820.0" cy="138.0" r="5" fill="white" stroke="#2a5" stroke-width="2"/>
+<text x="820.0" y="128.0" text-anchor="middle">2.73</text>
+<text x="820.0" y="350" text-anchor="middle">r_dry=20%</text>
+<text x="820.0" y="364" text-anchor="middle" fill="#c44">CONDENSE: not deliverable</text>
+<polyline points="600.0,204.4 710.0,185.2 820.0,138.0" fill="none" stroke="#2a5" stroke-width="2"/>
+</svg>

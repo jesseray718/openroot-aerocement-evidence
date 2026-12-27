@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: GPL-3.0-or-later   [CONFIRMED 2026-12-27 — maintainer decision; see LICENSES/README.md]
+# Owners — single maintainer per 2026-12-27 closeout decision (Jesse Ray McMillen, GitHub: jesseray718).
+# Before any push (hold-release posture still active), verify the handle maps to the intended account.
+
+*                       @jesseray718
+
+# documentation layer
+/docs/                  @jesseray718
+
+# software layer
+/sim/                   @jesseray718
+/scripts/               @jesseray718
+/.github/               @jesseray718
+
+# hardware designs layer — license election HELD pending separate decision record
+# (see LICENSES/DECISION-hardware.md); same owner until elected
+/hardware/              @jesseray718
+
+# licensing scaffolding — changes here require the recorded DECISION (LICENSES/DECISION-hardware.md)
+/LICENSES/              @jesseray718
+/.reuse/                @jesseray718

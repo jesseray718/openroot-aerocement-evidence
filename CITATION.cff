@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0   [CONFIRMED 2026-12-27 — docs-layer election; see LICENSES/README.md]
+cff-version: 1.2.0
+message: >-
+  If you use this software or documentation, please cite it as below. Hold-release posture:
+  do NOT deposit while repository-code / date-released remain placeholders and while the
+  hardware-layer license election is unresolved (LICENSES/DECISION-hardware.md). See
+  docs/PREPUBLICATION_CHECKLIST.md for the full gate sequence.
+title: >-
+  openroot-aerocement-evidence: Round-2 theoretical analysis chain for aerocement
+  thermal systems (Sections A-F), with runnable stdlib-only simulations and a
+  27-check verification suite
+abstract: >-
+  Evidence-honest analysis of aerocement/volumetric thermal-design corpora: alternative
+  design comparison (A), mixing/packing physics limits (B), buried-tunnel psychrometric
+  reachability (C), shape optimization with Pareto fronts (D), an energy ledger with every
+  denominator defined (E), and a verification suite including limiting cases (F). Every
+  quantitative claim carries an [M]/[S]/[L]/[A] label. Performance ratios such as R_th are
+  strictly conditional on waste/exhaust-heat regeneration and are upper-bound floors, not
+  COP or efficiency claims. The corpus contains NO measured values; all results are
+  theoretical/derived and labeled as such.
+type: software
+authors:
+  - family-names: McMillen
+    given-names: Jesse Ray
+    alias: jesseray718
+license: >-
+  Multi-layer per maintainer decision 2026-12-27: documentation CC-BY-SA-4.0; software
+  GPL-3.0-or-later; hardware designs election HELD pending a separate decision record
+  (candidate CERN-OHL-W-2.0 only if reciprocal design-file sharing is desired; no
+  royalty license adopted in the public bundle). Explicit no-patents posture: the licenses
+  as elected confer only the rights stated in their texts; no separate patent grant or
+  assertion is made by this project. Until deposited, resolve the license string to the
+  elected identifiers and drop the hardware clause once its election lands.
+date-released: "[PENDING — ISO date at first release; hold-release posture active]"
+repository-code: "[PENDING — repository URL at creation; nothing pushed per hold-release]"
+keywords:
+  - aerocement
+  - evaporative-cooling
+  - desiccant
+  - psychrometrics
+  - heat-exchanger
+  - evidence-labeling
+commits: "[PENDING]"

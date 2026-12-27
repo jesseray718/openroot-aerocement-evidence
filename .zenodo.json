@@ -1,0 +1,19 @@
+{
+  "_comment": "Zenodo deposition scaffold. DO NOT DEPOSIT while any field contains PENDING. Per maintainer decision 2026-12-27 (hold-release): upload_type and DOI-related metadata stay PENDING until external verification; creators resolved to the single maintainer. Fill upload_type (software vs publication vs dataset), license (Zenodo-recognized id AFTER elections land: docs CC-BY-SA-4.0 + software GPL-3.0-or-later confirmed; hardware election HELD), related_identifiers, and re-run the secret scan (checklist item 1) immediately before deposit.",
+  "title": "openroot-aerocement-evidence: Round-2 theoretical analysis chain (Sections A-F) with verification suite",
+  "upload_type": "PENDING-software-or-publication (external verification required per 2026-12-27 decision)",
+  "publication_date": "PENDING",
+  "license": "PENDING-after-license-elections (docs/software confirmed 2026-12-27; hardware election held)",
+  "creators": [
+    {
+      "name": "McMillen, Jesse Ray",
+      "affiliation": "",
+      "orcid": "PENDING-if-desired"
+    }
+  ],
+  "description": "<p>Theoretical evidence chain for aerocement thermal systems: alternatives comparison, packing physics, psychrometric reachability sweeps, shape optimization (Pareto fronts), energy ledger with defined denominators, 27-check verification suite. Pure-stdlib Python reproductions; NO measured values exist in the underlying corpus \u2014 all outputs labeled [M]/[S]/[L]/[A]. R_th-class ratios are conditional on waste/exhaust-heat regeneration (upper-bound floors; not COP/efficiency claims). Reproduce offline: bash scripts/ci_run_sims.sh</p>",
+  "keywords": ["aerocement", "evaporative cooling", "desiccant", "psychrometrics", "verification suite"],
+  "related_identifiers": [],
+  "grants": [],
+  "_security_note": "Quarantined credential-like source material (including MANIFESTO-class files with wallet addresses) was NEVER vendored here; wallet content omitted per 2026-12-27 decision; secret-count reconciliation and key rotation are maintainer OFFLINE actions tracked in SECURITY.md. See SECURITY.md and docs/PREPUBLICATION_CHECKLIST.md."
+}

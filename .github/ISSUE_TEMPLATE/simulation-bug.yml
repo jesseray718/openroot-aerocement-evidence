@@ -1,0 +1,23 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+name: Simulation bug / wrong result
+description: A simulation output looks wrong or contradicts a documented claim
+labels: [bug, simulation]
+body:
+  - type: input
+    id: script
+    attributes: {label: "Which script? (sim5..sim9)", validations: {required: true}}
+  - type: textarea
+    id: observed
+    attributes: {label: "Observed vs expected", validations: {required: true}}
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Affected layer
+      options: [hardware design doc, documentation, software]
+  - type: checkboxes
+    id: labels-check
+    attributes:
+      label: Evidence labeling intact?
+      options:
+        - label: "I checked whether the disputed number carries an [M]/[S]/[L]/[A] label"
+        - label: "Any quoted value is reproducible by running scripts/ci_run_sims.sh"

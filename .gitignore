@@ -1,0 +1,22 @@
+# --- Secrets & credentials: NEVER commit (pre-publication checklist item 1) ---
+ssh/
+id_*
+*.pem
+.env
+.env.*
+*.key
+secrets*
+credential*
+token*
+
+# --- Simulation run artifacts (regenerate: bash scripts/ci_run_sims.sh) ---
+sim/out/
+sim/figs/
+__pycache__/
+*.pyc
+
+# --- OS/editor noise ---
+.DS_Store
+*.swp
+.idea/
+.vscode/

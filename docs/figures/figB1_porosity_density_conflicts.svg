@@ -1,0 +1,60 @@
+<!--
+SPDX-FileCopyrightText: 2026 Jesse Ray McMillen (GitHub: jesseray718)
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" font-family="sans-serif" font-size="12">
+<rect width="760" height="480" fill="white"/>
+<text x="380.0" y="20" text-anchor="middle" font-size="14">Section B: porosity targets vs dry density (blend solids 2798 kg/m3)</text>
+<line x1="80.0" y1="425.0" x2="730.0" y2="425.0" stroke="#eee"/>
+<text x="72" y="429.0" text-anchor="end">300</text>
+<line x1="80.0" y1="370.0" x2="730.0" y2="370.0" stroke="#eee"/>
+<text x="72" y="374.0" text-anchor="end">400</text>
+<line x1="80.0" y1="315.0" x2="730.0" y2="315.0" stroke="#eee"/>
+<text x="72" y="319.0" text-anchor="end">500</text>
+<line x1="80.0" y1="260.0" x2="730.0" y2="260.0" stroke="#eee"/>
+<text x="72" y="264.0" text-anchor="end">600</text>
+<line x1="80.0" y1="205.0" x2="730.0" y2="205.0" stroke="#eee"/>
+<text x="72" y="209.0" text-anchor="end">700</text>
+<line x1="80.0" y1="150.0" x2="730.0" y2="150.0" stroke="#eee"/>
+<text x="72" y="154.0" text-anchor="end">800</text>
+<line x1="80.0" y1="95.0" x2="730.0" y2="95.0" stroke="#eee"/>
+<text x="72" y="99.0" text-anchor="end">900</text>
+<line x1="80.0" y1="40.0" x2="730.0" y2="40.0" stroke="#eee"/>
+<text x="72" y="44.0" text-anchor="end">1000</text>
+<line x1="80.0" y1="425.0" x2="80.0" y2="40.0" stroke="#eee"/>
+<text x="80.0" y="441" text-anchor="middle">50%</text>
+<line x1="152.22222222222229" y1="425.0" x2="152.22222222222229" y2="40.0" stroke="#eee"/>
+<text x="152.22222222222229" y="441" text-anchor="middle">55%</text>
+<line x1="224.44444444444443" y1="425.0" x2="224.44444444444443" y2="40.0" stroke="#eee"/>
+<text x="224.44444444444443" y="441" text-anchor="middle">60%</text>
+<line x1="296.66666666666674" y1="425.0" x2="296.66666666666674" y2="40.0" stroke="#eee"/>
+<text x="296.66666666666674" y="441" text-anchor="middle">65%</text>
+<line x1="368.88888888888886" y1="425.0" x2="368.88888888888886" y2="40.0" stroke="#eee"/>
+<text x="368.88888888888886" y="441" text-anchor="middle">70%</text>
+<line x1="441.11111111111114" y1="425.0" x2="441.11111111111114" y2="40.0" stroke="#eee"/>
+<text x="441.11111111111114" y="441" text-anchor="middle">75%</text>
+<line x1="513.3333333333335" y1="425.0" x2="513.3333333333335" y2="40.0" stroke="#eee"/>
+<text x="513.3333333333335" y="441" text-anchor="middle">80%</text>
+<line x1="585.5555555555555" y1="425.0" x2="585.5555555555555" y2="40.0" stroke="#eee"/>
+<text x="585.5555555555555" y="441" text-anchor="middle">85%</text>
+<line x1="657.7777777777779" y1="425.0" x2="657.7777777777779" y2="40.0" stroke="#eee"/>
+<text x="657.7777777777779" y="441" text-anchor="middle">90%</text>
+<line x1="730.0" y1="425.0" x2="730.0" y2="40.0" stroke="#eee"/>
+<text x="730.0" y="441" text-anchor="middle">95%</text>
+<text x="380.0" y="466" text-anchor="middle">total void fraction (porosity)</text>
+<text x="20" y="240.0" text-anchor="middle" transform="rotate(-90 20 240.0)">dry density (kg/m3)</text>
+<polyline points="80.0,-179.5 86.5,-172.5 93.0,-165.6 99.5,-158.7 106.0,-151.8 112.5,-144.8 119.0,-137.9 125.5,-131.0 132.0,-124.1 138.5,-117.1 145.0,-110.2 151.5,-103.3 158.0,-96.4 164.5,-89.4 171.0,-82.5 177.5,-75.6 184.0,-68.7 190.5,-61.7 197.0,-54.8 203.5,-47.9 210.0,-41.0 216.5,-34.0 223.0,-27.1 229.5,-20.2 236.0,-13.3 242.5,-6.3 249.0,0.6 255.5,7.5 262.0,14.4 268.5,21.4 275.0,28.3 281.5,35.2 288.0,42.1 294.5,49.1 301.0,56.0 307.5,62.9 314.0,69.8 320.5,76.8 327.0,83.7 333.5,90.6 340.0,97.5 346.5,104.5 353.0,111.4 359.5,118.3 366.0,125.2 372.5,132.2 379.0,139.1 385.5,146.0 392.0,152.9 398.5,159.9 405.0,166.8 411.5,173.7 418.0,180.6 424.5,187.6 431.0,194.5 437.5,201.4 444.0,208.3 450.5,215.3 457.0,222.2 463.5,229.1 470.0,236.0 476.5,243.0 483.0,249.9 489.5,256.8 496.0,263.7 502.5,270.7 509.0,277.6 515.5,284.5 522.0,291.4 528.5,298.4 535.0,305.3 541.5,312.2 548.0,319.1 554.5,326.1 561.0,333.0 567.5,339.9 574.0,346.8 580.5,353.8 587.0,360.7 593.5,367.6 600.0,374.6 606.5,381.5 613.0,388.4 619.5,395.3 626.0,402.3 632.5,409.2 639.0,416.1 645.5,423.0 652.0,430.0 658.5,436.9 665.0,443.8 671.5,450.7 678.0,457.7 684.5,464.6 691.0,471.5 697.5,478.4 704.0,485.4 710.5,492.3 717.0,499.2 723.5,506.1 730.0,513.1" fill="none" stroke="#333" stroke-width="2"/>
+<text x="701.1111111111112" y="474.2752793296089" text-anchor="end" fill="#333">rho_dry = 2798*(1-phi)</text>
+<rect x="368.88888888888886" y="40.0" width="216.66666666666669" height="385.0" fill="#ccdbee" opacity="0.5"/>
+<text x="477.22222222222234" y="54" text-anchor="middle" fill="#2a5a8a">whitepaper 70-85%</text>
+<rect x="440.8587623262675" y="205.0" width="103.24670282741585" height="110.0" fill="#cce5cc" opacity="0.8"/>
+<text x="492.48211373997543" y="199.0" text-anchor="middle" fill="#256d25">BUILD-001 500-700 kg/m3</text>
+<line x1="152.22222222222229" y1="425.0" x2="152.22222222222229" y2="40.0" stroke="#999" stroke-dasharray="6 3"/>
+<text x="152.22222222222229" y="51.0" text-anchor="middle" fill="#999">RLP 55.0%</text>
+<line x1="267.7777777777778" y1="425.0" x2="267.7777777777778" y2="40.0" stroke="#c80" stroke-dasharray="6 3"/>
+<text x="267.7777777777778" y="51.0" text-anchor="middle" fill="#c80">RCP 63.0%</text>
+<line x1="427.36070733442136" y1="425.0" x2="427.36070733442136" y2="40.0" stroke="#c44" stroke-dasharray="6 3"/>
+<text x="427.36070733442136" y="51.0" text-anchor="middle" fill="#c44">FCC/HCP 74.0%</text>
+<circle cx="611.2" cy="386.5" r="5" fill="#000"/>
+<text x="619.2" y="380.5">Phase-0 slab as written (370 kg/m3 @ ~87%)</text>
+</svg>

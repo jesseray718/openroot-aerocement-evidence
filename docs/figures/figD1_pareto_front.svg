@@ -1,0 +1,197 @@
+<!--
+SPDX-FileCopyrightText: 2026 Jesse Ray McMillen (GitHub: jesseray718)
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" font-family="sans-serif" font-size="11">
+<rect width="900" height="520" fill="white"/>
+<text x="450.0" y="22" text-anchor="middle" font-size="14">Section D: Pareto front — cooling per kg air vs aerocement cost (SIM7, theoretical)</text>
+<line x1="377.10290694819196" y1="45" x2="377.10290694819196" y2="465" stroke="#eee"/>
+<text x="377.10290694819196" y="481" text-anchor="middle">$100</text>
+<line x1="80" y1="465.0" x2="870" y2="465.0" stroke="#eee"/>
+<text x="72" y="469.0" text-anchor="end">0</text>
+<line x1="80" y1="428.1022244087571" x2="870" y2="428.1022244087571" stroke="#eee"/>
+<text x="72" y="432.1022244087571" text-anchor="end">5</text>
+<line x1="80" y1="391.20444881751416" x2="870" y2="391.20444881751416" stroke="#eee"/>
+<text x="72" y="395.20444881751416" text-anchor="end">10</text>
+<line x1="80" y1="354.30667322627124" x2="870" y2="354.30667322627124" stroke="#eee"/>
+<text x="72" y="358.30667322627124" text-anchor="end">15</text>
+<line x1="80" y1="317.4088976350283" x2="870" y2="317.4088976350283" stroke="#eee"/>
+<text x="72" y="321.4088976350283" text-anchor="end">20</text>
+<line x1="80" y1="280.5111220437854" x2="870" y2="280.5111220437854" stroke="#eee"/>
+<text x="72" y="284.5111220437854" text-anchor="end">25</text>
+<line x1="80" y1="243.61334645254246" x2="870" y2="243.61334645254246" stroke="#eee"/>
+<text x="72" y="247.61334645254246" text-anchor="end">30</text>
+<line x1="80" y1="206.71557086129957" x2="870" y2="206.71557086129957" stroke="#eee"/>
+<text x="72" y="210.71557086129957" text-anchor="end">35</text>
+<line x1="80" y1="169.81779527005665" x2="870" y2="169.81779527005665" stroke="#eee"/>
+<text x="72" y="173.81779527005665" text-anchor="end">40</text>
+<line x1="80" y1="132.92001967881373" x2="870" y2="132.92001967881373" stroke="#eee"/>
+<text x="72" y="136.92001967881373" text-anchor="end">45</text>
+<line x1="80" y1="96.02224408757081" x2="870" y2="96.02224408757081" stroke="#eee"/>
+<text x="72" y="100.02224408757081" text-anchor="end">50</text>
+<line x1="80" y1="59.12446849632789" x2="870" y2="59.12446849632789" stroke="#eee"/>
+<text x="72" y="63.12446849632789" text-anchor="end">55</text>
+<text x="450.0" y="506" text-anchor="middle">retail material cost ($/unit, log)</text>
+<text x="20" y="255.0" text-anchor="middle" transform="rotate(-90 20 255.0)">dT_db (K cooling per kg air)</text>
+<rect x="313.1" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="478.8" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="580.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="654.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="761.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="345.6" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="510.8" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="614.6" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="689.7" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="796.7" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="363.4" y="82.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="530.3" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="634.6" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="710.0" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="817.3" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="382.7" y="93.4" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="552.8" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="656.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="731.9" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="280.3" y="82.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="440.4" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="541.0" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="614.6" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="720.4" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="313.1" y="86.4" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="478.8" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="580.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="654.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="761.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="336.3" y="93.4" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="502.3" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="605.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="679.9" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="787.0" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="363.4" y="116.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="530.3" y="84.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="634.6" y="81.0" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="710.0" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="817.3" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="258.5" cy="95.9" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="413.1" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="512.5" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="585.4" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="690.6" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="294.2" cy="106.1" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="451.1" y="82.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="552.8" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="626.9" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="732.7" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="313.1" y="116.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="478.8" y="84.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="580.2" y="81.0" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="654.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="761.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="345.6" y="147.9" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="510.8" y="92.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="614.6" y="82.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="689.7" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="796.7" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="241.0" cy="119.0" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="393.2" cy="86.6" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="489.9" y="81.0" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="562.7" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="666.9" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="274.9" cy="134.1" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="431.9" cy="90.0" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="530.3" y="81.6" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="604.0" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="709.2" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="297.9" cy="150.4" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="457.3" y="92.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="558.5" y="82.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="633.5" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="739.3" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="332.3" cy="184.1" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="493.5" y="107.4" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="596.7" y="87.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="670.7" y="82.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="778.2" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="222.3" cy="150.4" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="377.1" cy="95.0" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="473.7" cy="85.2" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="544.0" y="81.1" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="648.1" y="80.7" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="258.5" cy="167.2" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="415.6" cy="101.7" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="515.0" cy="87.2" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="585.4" y="81.6" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="690.6" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="282.8" cy="184.1" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="442.9" cy="109.9" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="541.0" y="87.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="614.6" y="82.5" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="720.4" y="80.8" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="315.6" cy="216.7" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="481.3" cy="129.8" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="580.2" y="97.0" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="654.2" y="86.4" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="761.2" y="81.3" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="202.3" cy="216.7" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="351.1" cy="129.8" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="447.2" cy="99.5" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="518.3" cy="88.9" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="622.8" cy="83.8" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="231.8" cy="231.9" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="387.9" cy="141.0" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="485.1" cy="105.7" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="558.2" cy="92.0" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="662.6" cy="84.5" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="258.5" cy="246.2" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="415.6" cy="152.8" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="515.0" cy="112.8" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="587.9" cy="95.9" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="690.6" y="83.0" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<circle cx="294.2" cy="272.1" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="453.6" cy="176.7" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="555.3" cy="129.5" r="3" fill="disc_straight" opacity="0.55"/>
+<circle cx="629.4" cy="106.1" r="3" fill="disc_straight" opacity="0.55"/>
+<rect x="732.7" y="86.3" width="5" height="5" fill="disc_straight" opacity="0.85"/>
+<rect x="122.3" y="80.8" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="313.1" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="478.8" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="135.7" y="81.1" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="336.3" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="502.3" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="160.7" y="81.9" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="363.4" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="530.3" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="100.8" y="81.8" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="291.7" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="451.1" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="122.3" y="82.5" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="313.1" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="478.8" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="142.2" y="84.4" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="345.6" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="510.8" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<circle cx="88.0" cy="86.7" r="3" fill="disc_spiral" opacity="0.55"/>
+<rect x="272.4" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="429.4" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<circle cx="110.6" cy="88.1" r="3" fill="disc_spiral" opacity="0.55"/>
+<rect x="295.4" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="457.3" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="129.1" y="89.1" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="329.8" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="493.5" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<circle cx="80.0" cy="91.0" r="3" fill="disc_spiral" opacity="0.55"/>
+<rect x="256.0" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="413.1" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<circle cx="95.7" cy="93.1" r="3" fill="disc_spiral" opacity="0.55"/>
+<rect x="280.3" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="440.4" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<circle cx="124.8" cy="98.2" r="3" fill="disc_spiral" opacity="0.55"/>
+<rect x="313.1" y="80.8" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<rect x="478.8" y="80.7" width="5" height="5" fill="disc_spiral" opacity="0.85"/>
+<polyline points="80.0,91.0 88.0,86.7 103.3,84.3 124.8,83.3 258.5,83.2" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="90" cy="57" r="4" fill="#37c"/><text x="98" y="61">disc_straight</text>
+<circle cx="240" cy="57" r="4" fill="#2a5"/><text x="248" y="61">disc_spiral</text>
+<circle cx="390" cy="57" r="4" fill="#c80"/><text x="398" y="61">labyrinth</text>
+<line x1="540" y1="57" x2="556" y2="57" stroke="#000" stroke-width="2"/><text x="560" y="61">Pareto front</text>
+<text x="540" y="75" fill="#555">circle=passive, square=fan-assisted</text>
+</svg>

@@ -1,0 +1,23 @@
+Format: https://www.debian.org/doc/packaging-manuals/dep5/
+Upstream-Name: openroot-aerocement-evidence
+Upstream-Contact: Jesse Ray McMillen (GitHub: jesseray718)
+Source: [PENDING — repository URL; fill before publication]
+
+Files: docs/**
+Copyright: Copyright 2026 Jesse Ray McMillen (GitHub: jesseray718)
+License: CC-BY-SA-4.0
+
+Files: sim/** scripts/** .github/**
+Copyright: Copyright 2026 Jesse Ray McMillen (GitHub: jesseray718)
+License: GPL-3.0-or-later
+
+# Hardware layer: DECISION PENDING between the two options (see LICENSES/DECISION-hardware.md).
+# The OR-expression is deliberate: downstream users may elect either license today; on
+# decision, collapse to the single chosen identifier here AND in every hardware/** header.
+Files: hardware/**
+Copyright: Copyright 2026 Jesse Ray McMillen (GitHub: jesseray718)
+License: CC-BY-SA-4.0 OR CERN-OHL-W-2.0
+
+Files: README.md CITATION.cff .zenodo.json LICENSES/**
+Copyright: Copyright 2026 Jesse Ray McMillen (GitHub: jesseray718)
+License: CC-BY-SA-4.0
